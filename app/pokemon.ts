@@ -8,5 +8,5 @@ export const pokemonOptions = queryOptions({
     )
 
     return response.json()
-  },
+  }
 })

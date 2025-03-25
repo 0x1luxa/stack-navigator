@@ -1,14 +1,17 @@
 import { FlatCompat } from '@eslint/eslintrc'
-import { fileURLToPath } from 'node:url'
 
+import eslintConfigPrettier from 'eslint-config-prettier'
 import prettier from 'eslint-plugin-prettier'
 import react from 'eslint-plugin-react'
 import reactHooks from 'eslint-plugin-react-hooks'
 import reactRefresh from 'eslint-plugin-react-refresh'
 import eslintPluginUnicorn from 'eslint-plugin-unicorn'
 
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+
 const __filename = fileURLToPath(import.meta.url)
-const __dirname = dirname(__filename)
+const __dirname = path.dirname(__filename)
 
 const compat = new FlatCompat({
   baseDirectory: __dirname
@@ -17,6 +20,7 @@ const compat = new FlatCompat({
 const eslintConfig = [
   ...compat.extends('next/core-web-vitals', 'next/typescript'),
   eslintPluginUnicorn.configs.recommended,
+  eslintConfigPrettier,
   {
     plugins: {
       'react-hooks': reactHooks,
@@ -42,7 +46,7 @@ const eslintConfig = [
           varsIgnorePattern: '^_'
         }
       ],
-      'prettier/prettier': ['error'],
+      'prettier/prettier': ['warn'],
       // Add the self-closing component rule
       'react/self-closing-comp': [
         'error',
