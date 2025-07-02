@@ -1,6 +1,7 @@
 'use client'
 
 import { useRouter } from 'next/navigation'
+
 import { Button } from './ui/button'
 
 const locales = ['en', 'ru']
@@ -10,6 +11,7 @@ export default function LanguageSwitcher() {
 
   const setLanguage = (locale: string) => {
     // Set the cookie
+    // eslint-disable-next-line unicorn/no-document-cookie
     document.cookie = `locale=${locale};path=/;max-age=31536000`
     // Refresh the page to apply the new language
     router.refresh()
