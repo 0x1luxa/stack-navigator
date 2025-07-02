@@ -92,7 +92,7 @@ const eslintConfig = [
 
   {
     name: 'import/export',
-    files: ['**/*.{mjs,ts,tsx}'],
+    files: ['**/*.{*js,*ts,jsx,tsx}'],
     settings: {
       'import/resolver': {
         typescript: {
@@ -113,12 +113,6 @@ const eslintConfig = [
       'import/no-empty-named-blocks': 'error',
       'import/no-mutable-exports': 'error',
       'import/no-self-import': 'error',
-      'import/no-unassigned-import': [
-        'error',
-        {
-          allow: ['**/*.css']
-        }
-      ],
       'import/no-useless-path-segments': 'error',
       'import/order': [
         'error',
