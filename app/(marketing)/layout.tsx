@@ -1,8 +1,9 @@
-import Counter from '@/components/Counter'
 import Link from 'next/link'
 
+import Counter from '@/components/Counter'
+
 export default function MarketingLayout({
-  children,
+  children
 }: {
   children: React.ReactNode
 }) {

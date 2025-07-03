@@ -11,11 +11,11 @@ export const useStore = create<useStoreState>()(
     (set) => ({
       inputValue: 0,
       increment: () =>
-        set((state) => ({ inputValue: state.inputValue + 1 })),
+        set((state) => ({ inputValue: state.inputValue + 1 }))
     }),
     {
       name: 'store',
-      storage: createJSONStorage(() => localStorage),
+      storage: createJSONStorage(() => localStorage)
     }
   )
 )

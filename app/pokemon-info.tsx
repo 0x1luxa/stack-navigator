@@ -1,8 +1,9 @@
 'use client'
 
-import { pokemonOptions } from '@/app/pokemon'
 import { useSuspenseQuery } from '@tanstack/react-query'
 import Image from 'next/image'
+
+import { pokemonOptions } from '@/app/pokemon'
 
 export function PokemonInfo() {
   const { data } = useSuspenseQuery(pokemonOptions)

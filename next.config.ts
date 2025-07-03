@@ -6,14 +6,14 @@ const nextConfig: NextConfig = {
     // Настройка для SVG
     config.module.rules.push({
       test: /\.svg$/,
-      use: ['@svgr/webpack'],
+      use: ['@svgr/webpack']
     })
 
     return config
   },
   images: {
-    domains: ['raw.githubusercontent.com'], // need for images from pokeapi
-  },
+    domains: ['raw.githubusercontent.com'] // need for images from pokeapi
+  }
 }
 
 const withNextIntl = createNextIntlPlugin()

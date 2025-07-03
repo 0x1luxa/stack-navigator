@@ -1,8 +1,9 @@
 'use client'
 
-import { useStore } from '@/lib/store/store'
-import { useTranslations } from 'next-intl'
 import { useRouter } from 'next/navigation'
+import { useTranslations } from 'next-intl'
+
+import { useStore } from '@/lib/store/store'
 
 export default function Counter() {
   const router = useRouter()

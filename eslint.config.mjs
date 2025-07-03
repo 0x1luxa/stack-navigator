@@ -1,5 +1,4 @@
 import { FlatCompat } from '@eslint/eslintrc'
-
 import eslintConfigPrettier from 'eslint-config-prettier'
 import prettier from 'eslint-plugin-prettier'
 import react from 'eslint-plugin-react'
@@ -86,6 +85,55 @@ const eslintConfig = [
             args: true,
             arg: true
           }
+        }
+      ]
+    }
+  },
+
+  {
+    name: 'import/export',
+    files: ['**/*.{*js,*ts,jsx,tsx}'],
+    settings: {
+      'import/resolver': {
+        typescript: {
+          tsconfigRootDir: import.meta.dirname
+        }
+      }
+    },
+    rules: {
+      'import/consistent-type-specifier-style': [
+        'error',
+        'prefer-top-level'
+      ],
+      'import/first': 'error',
+      'import/newline-after-import': 'error',
+      'import/no-cycle': 'error',
+      'import/no-deprecated': 'warn',
+      'import/no-duplicates': 'error',
+      'import/no-empty-named-blocks': 'error',
+      'import/no-mutable-exports': 'error',
+      'import/no-self-import': 'error',
+      'import/no-useless-path-segments': 'error',
+      'import/order': [
+        'error',
+        {
+          alphabetize: {
+            caseInsensitive: true,
+            order: 'asc'
+          },
+          groups: [
+            'external',
+            'internal',
+            ['parent', 'sibling', 'index']
+          ],
+          'newlines-between': 'always',
+          pathGroups: [
+            {
+              group: 'parent',
+              pattern: '@/**',
+              position: 'before'
+            }
+          ]
         }
       ]
     }

@@ -1,6 +1,7 @@
-import Counter from '@/components/Counter'
-import { useLocale, useTranslations } from 'next-intl'
 import Link from 'next/link'
+import { useLocale, useTranslations } from 'next-intl'
+
+import Counter from '@/components/Counter'
 
 export default function About() {
   const t = useTranslations('HomePage')
