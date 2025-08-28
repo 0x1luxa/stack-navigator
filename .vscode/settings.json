@@ -7,9 +7,9 @@
   "editor.defaultFormatter": "dbaeumer.vscode-eslint",
   "editor.formatOnSave": false,
   "editor.codeActionsOnSave": [
+    "source.organizeImports",
     "source.addMissingImports",
-    "source.fixAll.eslint",
-    "source.organizeImports"
+    "source.fixAll.eslint"
   ],
   // Multiple language settings for json and jsonc files
   "[json][jsonc]": {
